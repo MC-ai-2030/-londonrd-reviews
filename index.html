@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rate Your Experience</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div id="logo"></div>
+  </header>
+
+  <div class="container">
+
+    <!-- Offer + Sentiment selection -->
+    <div class="section" id="main-section">
+      <h1 id="heading"></h1>
+      <p class="sub" id="subtext"></p>
+
+      <div class="sentiment-grid" id="sentiment-grid"></div>
+
+      <div class="checkbox-row">
+        <input type="checkbox" id="reward-checkbox" checked>
+        <label for="reward-checkbox" id="reward-label"></label>
+      </div>
+    </div>
+
+    <!-- Experience heading -->
+    <div class="section">
+      <h1 id="experience-heading"></h1>
+      <p class="sub" id="experience-subtext"></p>
+    </div>
+
+    <!-- Feedback form (for disappointed / okay) -->
+    <div class="feedback-section" id="feedback-section">
+      <h2 id="feedback-heading"></h2>
+      <p class="sub" id="feedback-subtext"></p>
+      <form id="feedback-form">
+        <textarea id="feedback-textarea"></textarea>
+        <br>
+        <button type="submit" class="btn-submit">Send Feedback</button>
+      </form>
+    </div>
+
+    <!-- Thank you (after feedback submit) -->
+    <div class="thank-you" id="thank-you">
+      <div class="check-icon">&#10003;</div>
+      <h2>Thank you!</h2>
+      <p id="thank-you-text"></p>
+    </div>
+
+  </div>
+
+  <!-- Redirect overlay (for loved it → Trustpilot) -->
+  <div class="redirect-overlay" id="redirect-overlay">
+    <div class="inner">
+      <div class="emoji">&#128525;</div>
+      <h2>Thank you! We're so glad!</h2>
+      <p>Redirecting you to Trustpilot...</p>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
